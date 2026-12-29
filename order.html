@@ -552,13 +552,15 @@ body{padding-top:72px;}
 @media(max-width:480px){.hero-preorder-row,.book-preorder-row{grid-template-columns:1fr;}}
 .canada-landing{padding-top:60px;padding-bottom:80px;}
 
-.order-section{background:#fff;padding:60px var(--pad) 80px;}
-.order-card{max-width:520px;margin:0 auto;text-align:center;}
-.order-cover{width:170px;height:auto;border-radius:3px;box-shadow:0 12px 28px rgba(0,0,0,0.3);margin-bottom:1.3rem;}
+.order-section{background:#fff;padding:28px var(--pad) 40px;min-height:calc(100vh - 72px);}
+.order-card{max-width:800px;margin:0 auto;display:grid;grid-template-columns:auto 1fr;column-gap:2.5rem;align-items:start;}
+.order-cover{grid-row:1 / span 2;width:230px;height:auto;display:block;border-radius:3px;box-shadow:0 12px 28px rgba(0,0,0,0.3);}
+.order-head{text-align:left;}
 .order-label{font-family:'Source Sans 3',sans-serif;font-size:0.72rem;letter-spacing:0.2em;text-transform:uppercase;color:#6b5f00;display:block;margin-bottom:0.4rem;font-weight:600;}
-.order-title{font-family:'Libre Baskerville',Georgia,serif;font-size:1.5rem;color:#1a2e45;margin:0 0 0.3rem;}
-.order-sub{font-size:0.95rem;color:#555;margin:0 0 0.5rem;}
-.order-card .buy-modal-list a{font-size:0.95rem;padding:11px 12px;}
+.order-title{font-family:'Libre Baskerville',Georgia,serif;font-size:1.5rem;color:#1a2e45;margin:0 0 0.3rem;line-height:1.25;}
+.order-sub{font-size:0.95rem;color:#555;margin:0 0 0.2rem;}
+.order-card .buy-modal-list a{font-size:0.92rem;padding:10px 10px;}
+@media(max-width:640px){.order-section{padding:18px var(--pad) 30px;}.order-card{grid-template-columns:92px 1fr;column-gap:1rem;}.order-cover{grid-row:1;width:92px;}.order-head{align-self:center;}.order-title{font-size:1.15rem;}.order-lists{grid-column:1 / span 2;}.order-card .buy-modal-list a{font-size:0.8rem;padding:7px 6px;}}
 /* Where-to-buy modal */
 .buy-modal{display:none;position:fixed;inset:0;z-index:300;background:rgba(10,20,32,0.72);align-items:center;justify-content:center;padding:1rem;}
 .buy-modal.open{display:flex;}
@@ -631,17 +633,17 @@ body{padding-top:72px;}
   </div>
 </div>
 
-<div class="page-header">
-  <span class="page-header-eyebrow">Out Now in Canada</span>
-  <h1 class="page-header-title">Order Now</h1>
-</div>
 <div class="menu-overlay" id="menu-overlay"></div>
 
 <section class="order-section">
   <div class="order-card">
     <img class="order-cover" src="Not_a_Good_Mother-Final.jpg" alt="NOT A GOOD MOTHER by Karabi George, book cover">
-    <h2 class="order-title">Order NOT A GOOD MOTHER</h2>
-    <p class="order-sub">Choose your retailer</p>
+    <div class="order-head">
+      <span class="order-label">Out Now in Canada</span>
+      <h1 class="order-title">Order NOT A GOOD MOTHER</h1>
+      <p class="order-sub">Choose your retailer</p>
+    </div>
+    <div class="order-lists">
     <p class="buy-modal-group">Print</p>
     <div class="buy-modal-list">
       <a href="https://www.indigo.ca/products/not-a-good-mother-1?variant=47183459221714" target="_blank" rel="noopener noreferrer">Indigo<small>Paperback</small></a>
@@ -655,6 +657,7 @@ body{padding-top:72px;}
       <a href="https://www.audible.ca/pd/Not-a-Good-Mother-Audiobook/B0HPTZRWM8" target="_blank" rel="noopener noreferrer">Audible<small>Audiobook</small></a>
       <a href="https://libro.fm/audiobooks/9781668174975-not-a-good-mother" target="_blank" rel="noopener noreferrer">Libro.fm<small>Audiobook &middot; supports indie stores</small></a>
       <a href="https://open.spotify.com/show/7hp7KcLQQ4s0S8oTJXVc41" target="_blank" rel="noopener noreferrer">Spotify<small>Audiobook</small></a>
+    </div>
     </div>
   </div>
 </section>
@@ -791,6 +794,21 @@ document.querySelectorAll('.goodreads-link').forEach(el=>{el.addEventListener('c
   document.addEventListener('keydown',function(e){ if(e.key==='Escape') closeM(); });
   function checkHash(){ if(location.hash==='#order') openM(); }
   checkHash(); window.addEventListener('hashchange',checkHash);
+})();
+</script>
+<script>
+(function(){
+  function sync(){
+    var c=document.querySelector('.order-cover'),h=document.querySelector('.order-head'),l=document.querySelector('.order-lists');
+    if(!c||!h||!l) return;
+    if(window.innerWidth<=640){ c.style.height=''; c.style.width=''; return; }
+    for(var i=0;i<2;i++){
+      var ht=l.getBoundingClientRect().bottom-h.getBoundingClientRect().top;
+      c.style.width='auto'; c.style.height=Math.round(ht)+'px';
+    }
+  }
+  window.addEventListener('load',sync); window.addEventListener('resize',sync);
+  if(document.readyState!=='loading') sync(); else document.addEventListener('DOMContentLoaded',sync);
 })();
 </script>
 </body>
