@@ -483,7 +483,6 @@ body.menu-open{
 .advance-section{background:#f0f3f8;padding:80px var(--pad);text-align:center;}
 .advance-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:1.25rem;max-width:1100px;margin:2.5rem auto 0;text-align:left;}
 .advance-card{background:#ffffff;border-radius:10px;padding:1.7rem 1rem 1.4rem;display:flex;flex-direction:column;box-shadow:0 8px 24px rgba(26,46,69,0.08);border-bottom:4px solid #ffff00;transition:transform .25s ease,box-shadow .25s ease;grid-column:span 3;}
-.advance-card:nth-child(13){grid-column:span 6;}
 .advance-card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(26,46,69,0.15);}
 .advance-quote-mark{font-family:'Libre Baskerville',Georgia,serif;font-size:3.4rem;line-height:0.4;color:#c9a600;opacity:1;margin-bottom:0.9rem;display:block;}
 .advance-quote{font-family:'Libre Baskerville',Georgia,serif;font-size:1rem;font-style:italic;color:var(--text-dark);line-height:1.65;margin-bottom:1.5rem;flex:1;}
@@ -548,6 +547,9 @@ body{padding-top:72px;}
 .buy-modal-list a:hover{background:#111e2e;}
 .buy-modal-list a small{display:block;font-family:'Source Sans 3',sans-serif;font-weight:400;font-size:0.74rem;color:rgba(255,255,255,0.75);margin-top:2px;line-height:1.2;}
 @media(max-width:420px){.buy-modal-list{gap:0.4rem;}.buy-modal-list a{padding:7px 6px;font-size:0.8rem;}.buy-modal-list a small{font-size:0.68rem;}}
+.pick-badge{display:block;margin-top:0.9rem;text-align:center;font-family:'Source Sans 3',sans-serif;font-size:0.9rem;font-weight:600;letter-spacing:0.02em;line-height:1.3;text-decoration:none;border-radius:3px;padding:9px 12px;color:#ffff00;border:1px solid rgba(255,255,0,0.55);}
+.pick-badge:hover{text-decoration:underline;}
+.pick-badge-dark{color:#1a2e45;border-color:rgba(26,46,69,0.5);}
 </style>
 <script>
 (function(){
@@ -723,6 +725,7 @@ body{padding-top:72px;}
       <div class="sidebar-ctas">
         <a href="https://www.goodreads.com/book/show/250951692-not-a-good-mother" target="_blank" rel="noopener noreferrer" class="btn btn-light goodreads-link">Rate &amp; review on Goodreads</a>
       </div>
+      <a class="pick-badge pick-badge-dark" href="https://www.indigo.ca/collections/indigo-picks-of-the-month" target="_blank" rel="noopener noreferrer">&#9733; Indigo&rsquo;s Fiction Pick of the Month &middot; January 2027</a>
     </div>
     </div>
   </div>
@@ -732,6 +735,13 @@ body{padding-top:72px;}
   <span class="section-label">Praise</span>
   <h2 class="preorder-heading">What readers are saying</h2>
   <div class="advance-grid">
+    <div class="advance-card">
+      <span class="advance-quote-mark">"</span>
+      <p class="advance-quote">January is the perfect time to cozy up with a gripping thriller, and NOT A GOOD MOTHER by Canadian debut author Karabi George delivers. Exploring motherhood, identity, and the experience of building a new life as an immigrant, it&rsquo;s a suspenseful read you&rsquo;ll want to bring to your next book club.</p>
+      <div class="advance-person">
+        <div><p class="advance-name">Kristi, Bookseller</p><p class="advance-credit">Indigo &middot; Fiction Pick of the Month</p></div>
+      </div>
+    </div>
     <div class="advance-card">
       <span class="advance-quote-mark">"</span>
       <p class="advance-quote">Karabi George's assured debut explores every parent's deepest fear&mdash;and delivers a warning: How deeply can you trust the closest people in your life? Haunted by the belief that she has failed her baby and struggling to bear the judgement of everyone around her, Reema's determination to uncover the truth could upend her entire life. Perfect for book clubs seeking thoughtful, character-driven thrillers.</p>
