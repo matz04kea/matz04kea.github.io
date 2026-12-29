@@ -721,7 +721,7 @@ body{padding-top:72px;}
 
     <div class="book-sidebar-ctas reveal">
       <div class="sidebar-ctas">
-        <a href="https://www.goodreads.com/book/show/250951692-not-a-good-mother" target="_blank" rel="noopener noreferrer" class="btn btn-light goodreads-link">Add to your Goodreads list</a>
+        <a href="https://www.goodreads.com/book/show/250951692-not-a-good-mother" target="_blank" rel="noopener noreferrer" class="btn btn-light goodreads-link">Rate &amp; review on Goodreads</a>
       </div>
     </div>
     </div>
@@ -957,6 +957,8 @@ document.querySelectorAll('.goodreads-link').forEach(el=>{el.addEventListener('c
   document.getElementById('buy-modal-close').addEventListener('click',closeM);
   m.addEventListener('click',function(e){ if(e.target===m) closeM(); });
   document.addEventListener('keydown',function(e){ if(e.key==='Escape') closeM(); });
+  function checkHash(){ if(location.hash==='#order') openM(); }
+  checkHash(); window.addEventListener('hashchange',checkHash);
 })();
 </script>
 </body>

@@ -805,7 +805,7 @@ body{padding-top:72px;}
     <h1 class="hero-title">Not a Good<br>Mother</h1>
     <p class="hero-intro">NOT A GOOD MOTHER is a fresh, twisty, page-turning thriller that explores the pressures of cultural duty and misogyny and the isolation of motherhood on a recent immigrant &mdash; a woman whose child is abducted from a park and who will do anything to get her back, only to discover that there&rsquo;s more to the kidnapping than she ever could have imagined.</p>
     <div class="hero-secondary-row">
-      <a href="#" class="btn btn-outline-white goodreads-link">Add to your Goodreads list</a>
+      <a href="#" class="btn btn-outline-white goodreads-link">Rate &amp; review on Goodreads</a>
     </div>
   </div>
 
@@ -1074,6 +1074,8 @@ document.querySelectorAll('.goodreads-link').forEach(el=>{el.addEventListener('c
   document.getElementById('buy-modal-close').addEventListener('click',closeM);
   m.addEventListener('click',function(e){ if(e.target===m) closeM(); });
   document.addEventListener('keydown',function(e){ if(e.key==='Escape') closeM(); });
+  function checkHash(){ if(location.hash==='#order') openM(); }
+  checkHash(); window.addEventListener('hashchange',checkHash);
 })();
 </script>
 </body>
