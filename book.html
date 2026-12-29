@@ -533,6 +533,20 @@ body{padding-top:72px;}
 .hero-preorder-row{margin-top:0.6rem;}
 .hero-preorder-row .btn,.book-preorder-row .btn,.hero-secondary-row .btn,.sidebar-ctas .btn{height:56px;padding:0 12px!important;}
 @media(max-width:600px){.hero-preorder-row,.book-preorder-row{display:flex!important;flex-wrap:wrap;justify-content:center;}.hero-preorder-row .btn,.book-preorder-row .btn{flex:0 0 calc(50% - 0.3rem)!important;width:auto!important;}}
+
+/* Where-to-buy modal */
+.buy-modal{display:none;position:fixed;inset:0;z-index:300;background:rgba(10,20,32,0.72);align-items:center;justify-content:center;padding:1rem;}
+.buy-modal.open{display:flex;}
+.buy-modal-card{max-height:94vh;overflow-y:auto;position:relative;background:#fff;border-radius:8px;max-width:520px;width:100%;padding:1.4rem 1.3rem 1.2rem;text-align:center;box-shadow:0 20px 50px rgba(0,0,0,0.4);}
+.buy-modal-close{position:absolute;top:6px;right:10px;background:none;border:0;font-size:1.7rem;line-height:1;cursor:pointer;color:#1a2e45;}
+.buy-modal-label{font-family:'Source Sans 3',sans-serif;font-size:0.68rem;letter-spacing:0.2em;text-transform:uppercase;color:#6b5f00;display:block;margin-bottom:0.3rem;font-weight:600;}
+.buy-modal-title{font-family:'Libre Baskerville',Georgia,serif;font-size:1.1rem;color:#1a2e45;margin:0 0 0.2rem;line-height:1.3;}
+.buy-modal-sub{font-size:0.88rem;color:#555;margin:0 0 0.8rem;}
+.buy-modal-list{display:grid;grid-template-columns:1fr 1fr;gap:0.5rem;}
+.buy-modal-list a{display:block;background:#1a2e45;color:#ffff00;font-family:'Libre Baskerville',Georgia,serif;font-weight:700;font-size:0.88rem;line-height:1.25;padding:9px 10px;border-radius:3px;text-decoration:none;}
+.buy-modal-list a:hover{background:#111e2e;}
+.buy-modal-list a small{display:block;font-family:'Source Sans 3',sans-serif;font-weight:400;font-size:0.74rem;color:rgba(255,255,255,0.75);margin-top:2px;line-height:1.2;}
+@media(max-width:420px){.buy-modal-list{grid-template-columns:1fr;gap:0.4rem;}.buy-modal-list a{padding:8px 10px;}}
 </style>
 <script>
 (function(){
@@ -621,7 +635,7 @@ body{padding-top:72px;}
     <li class="nav-preorder">
       <a href="javascript:void(0)" class="nav-preorder-btn">Order</a>
       <div class="nav-preorder-menu">
-        <a href="https://www.simonandschuster.ca/books/Not-a-Good-Mother/Karabi-George/9781668214145" target="_blank" rel="noopener noreferrer" class="nav-preorder-pill">Order Now &middot; Canada<span class="btn-sub">Released Dec 29, 2026</span></a>
+        <a href="https://www.simonandschuster.ca/books/Not-a-Good-Mother/Karabi-George/9781668214145" data-buy-ca target="_blank" rel="noopener noreferrer" class="nav-preorder-pill">Order Now &middot; Canada<span class="btn-sub">Released Dec 29, 2026</span></a>
         <a href="https://www.harpercollins.com/products/not-a-good-mother-karabi-george?variant=45306341457954" target="_blank" rel="noopener noreferrer" class="nav-preorder-pill">Preorder &middot; US<span class="btn-sub">Available Apr 6, 2027</span></a>
         <a href="https://bedfordsquarepublishers.co.uk/book/not-a-good-mother/" target="_blank" rel="noopener noreferrer" class="nav-preorder-pill">Preorder &middot; UK<span class="btn-sub">Available Feb 11, 2027</span></a>
       </div>
@@ -636,7 +650,7 @@ body{padding-top:72px;}
   <a href="contact.html" onclick="closeMobile()">Contact</a>
   <span class="mobile-menu-label">Order</span>
   <div class="mobile-preorder-row">
-    <a href="https://www.simonandschuster.ca/books/Not-a-Good-Mother/Karabi-George/9781668214145" target="_blank" rel="noopener noreferrer" class="mobile-preorder-pill">Order Now &middot; Canada<span class="btn-sub">Released Dec 29, 2026</span></a>
+    <a href="https://www.simonandschuster.ca/books/Not-a-Good-Mother/Karabi-George/9781668214145" data-buy-ca target="_blank" rel="noopener noreferrer" class="mobile-preorder-pill">Order Now &middot; Canada<span class="btn-sub">Released Dec 29, 2026</span></a>
     <a href="https://www.harpercollins.com/products/not-a-good-mother-karabi-george?variant=45306341457954" target="_blank" rel="noopener noreferrer" class="mobile-preorder-pill">Preorder &middot; US<span class="btn-sub">Available Apr 6, 2027</span></a>
     <a href="https://bedfordsquarepublishers.co.uk/book/not-a-good-mother/" target="_blank" rel="noopener noreferrer" class="mobile-preorder-pill">Preorder &middot; UK<span class="btn-sub">Available Feb 11, 2027</span></a>
   </div>
@@ -698,7 +712,7 @@ body{padding-top:72px;}
       </div>
       <span class="section-label sidebar-preorder-label" style="text-align:center;display:block;">Order Now</span>
       <div class="book-preorder-row">
-        <a href="https://www.simonandschuster.ca/books/Not-a-Good-Mother/Karabi-George/9781668214145" target="_blank" rel="noopener noreferrer" class="btn btn-teal">Order Now &middot; Canada<span class="btn-sub">Released Dec 29, 2026</span></a>
+        <a href="https://www.simonandschuster.ca/books/Not-a-Good-Mother/Karabi-George/9781668214145" data-buy-ca target="_blank" rel="noopener noreferrer" class="btn btn-teal">Order Now &middot; Canada<span class="btn-sub">Released Dec 29, 2026</span></a>
         <a href="https://www.harpercollins.com/products/not-a-good-mother-karabi-george?variant=45306341457954" target="_blank" rel="noopener noreferrer" class="btn btn-teal">Preorder &middot; US<span class="btn-sub">Available Apr 6, 2027</span></a>
         <a href="https://bedfordsquarepublishers.co.uk/book/not-a-good-mother/" target="_blank" rel="noopener noreferrer" class="btn btn-teal">Preorder &middot; UK<span class="btn-sub">Available Feb 11, 2027</span></a>
       </div>
@@ -908,6 +922,35 @@ document.querySelectorAll('.newsletter-btn').forEach(btn=>{btn.addEventListener(
 })());});
 document.querySelectorAll('.goodreads-link').forEach(el=>{el.addEventListener('click',e=>{e.preventDefault();window.open('https://www.goodreads.com/book/show/250951692-not-a-good-mother','_blank');});});
 
+</script>
+
+<div class="buy-modal" id="buy-modal" role="dialog" aria-modal="true" aria-labelledby="buy-modal-title">
+  <div class="buy-modal-card">
+    <button type="button" class="buy-modal-close" id="buy-modal-close" aria-label="Close">&times;</button>
+    <span class="buy-modal-label">Out Now in Canada</span>
+    <h2 class="buy-modal-title" id="buy-modal-title">Order NOT A GOOD MOTHER</h2>
+    <p class="buy-modal-sub">Choose your retailer</p>
+    <div class="buy-modal-list">
+      <a href="https://www.indigo.ca/products/not-a-good-mother-1?variant=47183459221714" target="_blank" rel="noopener noreferrer">Indigo<small>Paperback</small></a>
+      <a href="https://www.amazon.ca/Not-Good-Mother-Karabi-George/dp/1668214148" target="_blank" rel="noopener noreferrer">Amazon.ca<small>Paperback &amp; Kindle</small></a>
+      <a href="https://www.indiebookstores.ca/book/9781668214145/" target="_blank" rel="noopener noreferrer">IndieBookstores.ca<small>Support an independent bookstore</small></a>
+      <a href="https://www.kobo.com/ca/en/ebook/not-a-good-mother-2" target="_blank" rel="noopener noreferrer">Kobo<small>eBook</small></a>
+      <a href="https://open.spotify.com/show/7hp7KcLQQ4s0S8oTJXVc41" target="_blank" rel="noopener noreferrer">Spotify<small>Audiobook</small></a>
+      <a href="https://www.simonandschuster.ca/books/Not-a-Good-Mother/Karabi-George/9781668214145" target="_blank" rel="noopener noreferrer">Simon &amp; Schuster Canada<small>Publisher</small></a>
+    </div>
+  </div>
+</div>
+<script>
+(function(){
+  var m=document.getElementById('buy-modal'); if(!m) return;
+  function openM(){ m.classList.add('open'); document.body.style.overflow='hidden'; }
+  function closeM(){ m.classList.remove('open'); document.body.style.overflow=''; }
+  var links=document.querySelectorAll('[data-buy-ca]');
+  for(var i=0;i<links.length;i++){ links[i].addEventListener('click',function(e){ e.preventDefault(); openM(); }); }
+  document.getElementById('buy-modal-close').addEventListener('click',closeM);
+  m.addEventListener('click',function(e){ if(e.target===m) closeM(); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') closeM(); });
+})();
 </script>
 </body>
 </html>
