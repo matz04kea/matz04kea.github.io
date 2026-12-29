@@ -347,11 +347,12 @@ body{padding-top:72px;}
 .buy-modal-label{font-family:'Source Sans 3',sans-serif;font-size:0.68rem;letter-spacing:0.2em;text-transform:uppercase;color:#6b5f00;display:block;margin-bottom:0.3rem;font-weight:600;}
 .buy-modal-title{font-family:'Libre Baskerville',Georgia,serif;font-size:1.1rem;color:#1a2e45;margin:0 0 0.2rem;line-height:1.3;}
 .buy-modal-sub{font-size:0.88rem;color:#555;margin:0 0 0.8rem;}
+.buy-modal-group{font-family:'Source Sans 3',sans-serif;font-size:0.68rem;letter-spacing:0.18em;text-transform:uppercase;color:#6b6b6b;font-weight:600;margin:0.7rem 0 0.35rem;text-align:left;}
 .buy-modal-list{display:grid;grid-template-columns:1fr 1fr;gap:0.5rem;}
 .buy-modal-list a{display:block;background:#1a2e45;color:#ffff00;font-family:'Libre Baskerville',Georgia,serif;font-weight:700;font-size:0.88rem;line-height:1.25;padding:9px 10px;border-radius:3px;text-decoration:none;}
 .buy-modal-list a:hover{background:#111e2e;}
 .buy-modal-list a small{display:block;font-family:'Source Sans 3',sans-serif;font-weight:400;font-size:0.74rem;color:rgba(255,255,255,0.75);margin-top:2px;line-height:1.2;}
-@media(max-width:420px){.buy-modal-list{grid-template-columns:1fr;gap:0.4rem;}.buy-modal-list a{padding:8px 10px;}}
+@media(max-width:420px){.buy-modal-list{gap:0.4rem;}.buy-modal-list a{padding:7px 6px;font-size:0.8rem;}.buy-modal-list a small{font-size:0.68rem;}}
 </style>
 <script src="https://www.google.com/recaptcha/api.js" async defer>
 // Newsletter subscribe fix - ensure button works on mobile
@@ -509,7 +510,7 @@ document.querySelectorAll('.newsletter-form').forEach(function(form) {
   <div class="newsletter-inner">
     <span class="section-label section-label-light" style="display:block;text-align:center;">Stay in the Loop</span>
     <h2 class="newsletter-heading">Sign Up for Updates</h2>
-    <p class="newsletter-sub">Cover reveals, publication news and writing dispatches — straight to your inbox.</p>
+    <p class="newsletter-sub">Book news, events and writing dispatches — straight to your inbox.</p>
     <div class="newsletter-form">
       <input type="email" class="newsletter-input" placeholder="Your email address">
       <button class="newsletter-btn">Subscribe</button>
@@ -625,13 +626,19 @@ if(contactForm){
     <span class="buy-modal-label">Out Now in Canada</span>
     <h2 class="buy-modal-title" id="buy-modal-title">Order NOT A GOOD MOTHER</h2>
     <p class="buy-modal-sub">Choose your retailer</p>
+    <p class="buy-modal-group">Print</p>
     <div class="buy-modal-list">
       <a href="https://www.indigo.ca/products/not-a-good-mother-1?variant=47183459221714" target="_blank" rel="noopener noreferrer">Indigo<small>Paperback</small></a>
-      <a href="https://www.amazon.ca/Not-Good-Mother-Karabi-George/dp/1668214148" target="_blank" rel="noopener noreferrer">Amazon.ca<small>Paperback &amp; Kindle</small></a>
-      <a href="https://www.indiebookstores.ca/book/9781668214145/" target="_blank" rel="noopener noreferrer">IndieBookstores.ca<small>Support an independent bookstore</small></a>
-      <a href="https://www.kobo.com/ca/en/ebook/not-a-good-mother-2" target="_blank" rel="noopener noreferrer">Kobo<small>eBook</small></a>
-      <a href="https://open.spotify.com/show/7hp7KcLQQ4s0S8oTJXVc41" target="_blank" rel="noopener noreferrer">Spotify<small>Audiobook</small></a>
+      <a href="https://www.amazon.ca/Not-Good-Mother-Karabi-George/dp/1668214148" target="_blank" rel="noopener noreferrer">Amazon.ca<small>Paperback</small></a>
+      <a href="https://www.indiebookstores.ca/book/9781668214145/" target="_blank" rel="noopener noreferrer">IndieBookstores.ca<small>Support an indie bookstore</small></a>
       <a href="https://www.simonandschuster.ca/books/Not-a-Good-Mother/Karabi-George/9781668214145" target="_blank" rel="noopener noreferrer">Simon &amp; Schuster Canada<small>Publisher</small></a>
+    </div>
+    <p class="buy-modal-group">eBook &amp; Audiobook</p>
+    <div class="buy-modal-list">
+      <a href="https://www.kobo.com/ca/en/ebook/not-a-good-mother-2" target="_blank" rel="noopener noreferrer">Kobo<small>eBook</small></a>
+      <a href="https://www.audible.ca/pd/Not-a-Good-Mother-Audiobook/B0HPTZRWM8" target="_blank" rel="noopener noreferrer">Audible<small>Audiobook</small></a>
+      <a href="https://libro.fm/audiobooks/9781668174975-not-a-good-mother" target="_blank" rel="noopener noreferrer">Libro.fm<small>Audiobook &middot; supports indie stores</small></a>
+      <a href="https://open.spotify.com/show/7hp7KcLQQ4s0S8oTJXVc41" target="_blank" rel="noopener noreferrer">Spotify<small>Audiobook</small></a>
     </div>
   </div>
 </div>
