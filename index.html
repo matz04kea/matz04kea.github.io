@@ -683,35 +683,8 @@ body.menu-open{
 .mobile-preorder-pill.disabled{background:#c9c96a;color:#4a4a2a;}
 
 
-/* Canada pre-order campaign */
-.canada-section{background:#fff;padding:70px var(--pad);scroll-margin-top:90px;}
-.canada-card{max-width:960px;margin:0 auto;background:linear-gradient(135deg,#2f6090 0%,#1a2e45 55%,#111e2e 100%);border-radius:8px;padding:2.6rem 2.4rem;display:grid;grid-template-columns:1fr auto;gap:2.5rem;align-items:center;color:#fff;box-shadow:0 14px 34px rgba(26,46,69,0.18);}
-.canada-label{font-family:'Source Sans 3',sans-serif;font-size:0.72rem;letter-spacing:0.2em;text-transform:uppercase;color:#ffff00;display:block;margin-bottom:0.6rem;}
-.canada-title{font-family:'Libre Baskerville',Georgia,serif;font-size:clamp(1.5rem,2.6vw,2rem);font-weight:700;line-height:1.25;color:#fff;margin-bottom:0.8rem;}
-.canada-sub{font-size:1.02rem;color:rgba(255,255,255,0.88);margin-bottom:1.2rem;}
-.canada-steps{list-style:none;counter-reset:cs;margin:0 0 1.5rem;padding:0;}
-.canada-steps li{counter-increment:cs;position:relative;padding-left:2.2rem;margin-bottom:0.5rem;font-size:1rem;color:#fff;}
-.canada-steps li::before{content:counter(cs);position:absolute;left:0;top:2px;width:1.5rem;height:1.5rem;border-radius:50%;background:#ffff00;color:#111e2e;font-weight:700;font-size:0.8rem;display:flex;align-items:center;justify-content:center;line-height:1;}
-.canada-card .btn-light{background:#ffff00;color:#111e2e;border:1px solid #ffff00;}
-.canada-card .btn-light:hover{background:#e6c800;border-color:#e6c800;color:#111e2e;}
-.canada-alt{font-size:0.9rem;color:rgba(255,255,255,0.8);margin-top:1rem;}
-.canada-alt a{color:#ffff00;}
-.canada-note{font-size:0.78rem;color:rgba(255,255,255,0.65);margin-top:0.6rem;}
-.canada-gifts{display:flex;align-items:center;gap:1.2rem;}
-.canada-gifts img{display:block;border-radius:4px;box-shadow:0 8px 20px rgba(0,0,0,0.35);}
-.canada-gifts .g-sticker{width:150px;height:150px;border-radius:50%;}
-.canada-gifts .g-bookmark{width:112px;height:auto;}
-@media(max-width:800px){.canada-card{grid-template-columns:1fr;padding:2rem 1.5rem;}.canada-gifts{justify-content:center;order:-1;}.canada-gifts .g-sticker{width:120px;height:120px;}.canada-gifts .g-bookmark{width:90px;}}
 
-/* Sticky promo strip */
-body{padding-top:116px;}
-.promo-strip{position:fixed;top:72px;left:0;right:0;z-index:98;height:44px;display:flex;align-items:center;justify-content:center;gap:0.35rem;background:#1a2e45;color:#fff;text-decoration:none;padding:0 var(--pad);font-family:'Source Sans 3',sans-serif;font-size:0.95rem;white-space:nowrap;overflow:hidden;border-bottom:3px solid #ffff00;}
-.promo-strip strong{color:#ffff00;font-weight:600;}
-.promo-strip .promo-arrow{color:#ffff00;margin-left:0.2rem;}
-.promo-strip:hover .promo-text{text-decoration:underline;}
-.promo-short{display:none;}
-@media(max-width:600px){.promo-strip{font-size:0.82rem;padding:0 3%;}.promo-long{display:none;}.promo-short{display:inline;}}
-.canada-section{scroll-margin-top:130px;}
+body{padding-top:72px;}
 /* Preorder button subtext + alignment */
 .btn-sub{display:block;font-family:'Source Sans 3',sans-serif;font-size:0.7rem;font-weight:400;letter-spacing:0.05em;text-transform:none;opacity:0.8;margin-top:2px;line-height:1.2;}
 .hero-preorder-row,.hero-secondary-row,.book-preorder-row,.sidebar-ctas{display:grid!important;gap:0.6rem;}
@@ -787,9 +760,9 @@ body{padding-top:116px;}
     <li><a href="about.html" id="nav-about">About</a></li>
     <li><a href="contact.html" id="nav-contact">Contact</a></li>
     <li class="nav-preorder">
-      <a href="javascript:void(0)" class="nav-preorder-btn">Preorder</a>
+      <a href="javascript:void(0)" class="nav-preorder-btn">Order</a>
       <div class="nav-preorder-menu">
-        <a href="https://www.simonandschuster.ca/books/Not-a-Good-Mother/Karabi-George/9781668214145" target="_blank" rel="noopener noreferrer" class="nav-preorder-pill">Preorder &middot; Canada<span class="btn-sub">Available Dec 29, 2026</span></a>
+        <a href="https://www.simonandschuster.ca/books/Not-a-Good-Mother/Karabi-George/9781668214145" target="_blank" rel="noopener noreferrer" class="nav-preorder-pill">Order Now &middot; Canada<span class="btn-sub">Released Dec 29, 2026</span></a>
         <a href="https://www.harpercollins.com/products/not-a-good-mother-karabi-george?variant=45306341457954" target="_blank" rel="noopener noreferrer" class="nav-preorder-pill">Preorder &middot; US<span class="btn-sub">Available Apr 6, 2027</span></a>
         <a href="https://bedfordsquarepublishers.co.uk/book/not-a-good-mother/" target="_blank" rel="noopener noreferrer" class="nav-preorder-pill">Preorder &middot; UK<span class="btn-sub">Available Feb 11, 2027</span></a>
       </div>
@@ -802,19 +775,18 @@ body{padding-top:116px;}
   <a href="writings.html" onclick="closeMobile()">Newsletter</a>
   <a href="about.html" onclick="closeMobile()">About</a>
   <a href="contact.html" onclick="closeMobile()">Contact</a>
-  <span class="mobile-menu-label">Preorder</span>
+  <span class="mobile-menu-label">Order</span>
   <div class="mobile-preorder-row">
-    <a href="https://www.simonandschuster.ca/books/Not-a-Good-Mother/Karabi-George/9781668214145" target="_blank" rel="noopener noreferrer" class="mobile-preorder-pill">Preorder &middot; Canada<span class="btn-sub">Available Dec 29, 2026</span></a>
+    <a href="https://www.simonandschuster.ca/books/Not-a-Good-Mother/Karabi-George/9781668214145" target="_blank" rel="noopener noreferrer" class="mobile-preorder-pill">Order Now &middot; Canada<span class="btn-sub">Released Dec 29, 2026</span></a>
     <a href="https://www.harpercollins.com/products/not-a-good-mother-karabi-george?variant=45306341457954" target="_blank" rel="noopener noreferrer" class="mobile-preorder-pill">Preorder &middot; US<span class="btn-sub">Available Apr 6, 2027</span></a>
     <a href="https://bedfordsquarepublishers.co.uk/book/not-a-good-mother/" target="_blank" rel="noopener noreferrer" class="mobile-preorder-pill">Preorder &middot; UK<span class="btn-sub">Available Feb 11, 2027</span></a>
   </div>
 </div>
 <div class="menu-overlay" id="menu-overlay"></div>
 
-<a class="promo-strip" href="canada-preorder.html"><span class="promo-text promo-long"><strong>Canada pre-order offer:</strong> Pre-order NOT A GOOD MOTHER and get a free bookmark + sticker (while supplies last)</span><span class="promo-text promo-short"><strong>Canada pre-order offer:</strong> Free bookmark + sticker</span><span class="promo-arrow">&rarr;</span></a>
 <section class="hero">
   <div class="hero-text">
-    <span class="hero-eyebrow">Debut Novel &middot; Releasing December 2026</span>
+    <span class="hero-eyebrow">Debut Novel &middot; Out Now in Canada</span>
     <h1 class="hero-title">Not a Good<br>Mother</h1>
     <p class="hero-intro">NOT A GOOD MOTHER is a fresh, twisty, page-turning thriller that explores the pressures of cultural duty and misogyny and the isolation of motherhood on a recent immigrant &mdash; a woman whose child is abducted from a park and who will do anything to get her back, only to discover that there&rsquo;s more to the kidnapping than she ever could have imagined.</p>
     <div class="hero-secondary-row">
@@ -831,7 +803,7 @@ body{padding-top:116px;}
       </picture>
     </a>
     <div class="hero-preorder-row">
-      <a href="https://www.simonandschuster.ca/books/Not-a-Good-Mother/Karabi-George/9781668214145" target="_blank" rel="noopener noreferrer" class="btn btn-light">Preorder &middot; Canada<span class="btn-sub">Available Dec 29, 2026</span></a>
+      <a href="https://www.simonandschuster.ca/books/Not-a-Good-Mother/Karabi-George/9781668214145" target="_blank" rel="noopener noreferrer" class="btn btn-light">Order Now &middot; Canada<span class="btn-sub">Released Dec 29, 2026</span></a>
       <a href="https://www.harpercollins.com/products/not-a-good-mother-karabi-george?variant=45306341457954" target="_blank" rel="noopener noreferrer" class="btn btn-light">Preorder &middot; US<span class="btn-sub">Available Apr 6, 2027</span></a>
       <a href="https://bedfordsquarepublishers.co.uk/book/not-a-good-mother/" target="_blank" rel="noopener noreferrer" class="btn btn-light">Preorder &middot; UK<span class="btn-sub">Available Feb 11, 2027</span></a>
     </div>
