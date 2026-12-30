@@ -712,6 +712,8 @@ body{padding-top:72px;}
 .pick-badge{display:block;margin-top:0.9rem;text-align:center;font-family:'Source Sans 3',sans-serif;font-size:0.9rem;font-weight:600;letter-spacing:0.02em;line-height:1.3;text-decoration:none;border-radius:3px;padding:9px 12px;color:#ffff00;border:1px solid rgba(255,255,0,0.55);}
 .pick-badge:hover{text-decoration:underline;}
 .pick-badge-dark{color:#1a2e45;border-color:rgba(26,46,69,0.5);}
+.signed-note{margin-top:0.7rem;text-align:center;font-family:'Source Sans 3',sans-serif;font-size:0.92rem;line-height:1.4;background:#ffff00;color:#111e2e;border-radius:3px;padding:10px 12px;}
+.signed-note strong{font-weight:700;}
 </style>
 <script>
 (function(){
@@ -811,6 +813,8 @@ body{padding-top:72px;}
       <a href="#" class="btn btn-outline-white goodreads-link">Rate &amp; review on Goodreads</a>
     </div>
       <a class="pick-badge" href="https://www.indigo.ca/collections/indigo-picks-of-the-month" target="_blank" rel="noopener noreferrer">&#9733; Indigo&rsquo;s Fiction Pick of the Month &middot; January 2027</a>
+      <!-- SIGNED COPIES NOTICE: hides itself after Jan 5, 2027; delete this block when no longer needed -->
+      <p class="signed-note" id="signed-note" data-expires="2027-01-05T23:59:59"><strong>Signed copies available</strong> at Indigo Erin Mills, Indigo Sherway Gardens and Indigo Fairview Mall (while they last)</p>
   </div>
 
   
@@ -1081,6 +1085,9 @@ document.querySelectorAll('.goodreads-link').forEach(el=>{el.addEventListener('c
   function checkHash(){ if(location.hash==='#order') openM(); }
   checkHash(); window.addEventListener('hashchange',checkHash);
 })();
+</script>
+<script>
+(function(){var n=document.getElementById('signed-note');if(!n)return;var d=new Date(n.getAttribute('data-expires'));if(isNaN(d.getTime())||new Date()>d){n.style.display='none';}})();
 </script>
 </body>
 </html>
